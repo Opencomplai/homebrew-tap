@@ -5,8 +5,8 @@ class Opencomplai < Formula
 
   desc "Command-line EU AI Act compliance checks for AI systems"
   homepage "https://opencomplai.com"
-  url "https://files.pythonhosted.org/packages/15/08/3f4f2bdef78b834d47c27298faed395287d7e6e325b20b5ec01f7fc57c13/opencomplai-0.16.0.tar.gz"
-  sha256 "92a0a43a44b448093385d612809c2109d5556c3330cb63564515519c21b8adfa"
+  url "https://files.pythonhosted.org/packages/1d/93/33a0fc192ce17fbb6735ff3a4073b133d54c96a5444f47caf6d43df61547/opencomplai-0.17.0.tar.gz"
+  sha256 "e7bb34a4d22a43117476ab0acd1fa210f6c509818a46b18d1d48abbf1e109655"
   license "AGPL-3.0-only"
 
   depends_on "pkgconf" => :build
@@ -20,8 +20,8 @@ class Opencomplai < Formula
   uses_from_macos "zlib"
 
   resource "annotated-doc" do
-    url "https://files.pythonhosted.org/packages/0f/6e/a61e86e43bb6039b31a33a8f5fba76fe1cdacf3661e7b9756d4ff1b28cdc/annotated_doc-0.0.6.tar.gz"
-    sha256 "7969bb69912085b2285849c0dcac0b4b374fd180c13cf10a87f284ffcf347bbf"
+    url "https://files.pythonhosted.org/packages/0b/7d/bdbf3062e5dae31da8b3de1e3269110beb93d268df4a7f6d22b167c6cee0/annotated_doc-0.0.7.tar.gz"
+    sha256 "0a30ef8f5322a4173720ae6712dc9a5e58f5a19868f3f167b4b5778db066c2b5"
   end
 
   resource "annotated-types" do
@@ -40,8 +40,8 @@ class Opencomplai < Formula
   end
 
   resource "fonttools" do
-    url "https://files.pythonhosted.org/packages/0c/b5/672312ae80ce8b8eb9779c56052a24c8f36652aa7293a1a420553bcf03e5/fonttools-4.68.0.tar.gz"
-    sha256 "73294e233070f71e2b3653b6bd8564af676d57f26d075761fb06d1ab2e4a7a5d"
+    url "https://files.pythonhosted.org/packages/06/7a/83dd380d74b56a57c3eafce90265035d8727469d05ca4d2942d14367a6c7/fonttools-4.69.1.tar.gz"
+    sha256 "d09a2ea8ed4c71ac52e789ba9313da3e26cee3f812400d7e8a8b3a38d0f98dfe"
   end
 
   resource "fpdf2" do
@@ -60,13 +60,13 @@ class Opencomplai < Formula
   end
 
   resource "opencomplai-cli" do
-    url "https://files.pythonhosted.org/packages/6f/c3/77e8ed14cfc7d6fc5e858639093b5d219e125d1c066d3e707b6e49ac29b4/opencomplai_cli-0.16.0.tar.gz"
-    sha256 "618b0e51ff23e1a23e7182684dd8fa55c81c2052d8c89c7ef3cc7cb16689f098"
+    url "https://files.pythonhosted.org/packages/0e/9c/770c72612e340a332110d80b9a572ce199bdd8f1b3b0e8b49546610b5f77/opencomplai_cli-0.17.0.tar.gz"
+    sha256 "cdc7bf934cbeec4099e0e73f9796b394167826cce0519290a69b037482daa20f"
   end
 
   resource "opencomplai-core" do
-    url "https://files.pythonhosted.org/packages/da/4e/bc67b6a0b7a19037b4d4e424bc0af758f23c8fe8a713c73cb73107c2fb3a/opencomplai_core-0.16.0.tar.gz"
-    sha256 "384e6c1aaaa680f75a783db55ce6c37cb71e7c4c48bbf7972b4f0f229d841cb4"
+    url "https://files.pythonhosted.org/packages/a6/17/053ab5f68b053de14d45b25e1dfe6db2165626584c600d71eb4de2cbd91c/opencomplai_core-0.17.0.tar.gz"
+    sha256 "e58958240bc44fb30f43dcdf7d930cc6d75ba81d51cd3f3eba1fda4f48af0937"
   end
 
   resource "pillow" do
@@ -85,13 +85,13 @@ class Opencomplai < Formula
   end
 
   resource "pydantic" do
-    url "https://files.pythonhosted.org/packages/b4/fc/1203d011145c98ddce3cd2f505bb54375ef8d43223053df6bfcf3c746f46/pydantic-2.14.3.tar.gz"
-    sha256 "1054f237f4d4733e5a30e1e2333bd33a2004ab9ab1510bd053a9a31bb48e232d"
+    url "https://files.pythonhosted.org/packages/8e/25/3ec212432a6031b65f043eaca9c820ddf87c0d0aa330023e64f79fcb5db6/pydantic-2.14.4.tar.gz"
+    sha256 "7c19f1d46f8accf55a4617a6116e1ade64840870f397b846a2c53fb9019414ba"
   end
 
   resource "pydantic-core" do
-    url "https://files.pythonhosted.org/packages/9c/0f/34f9ce4ba701dd0b815033ef94d99b56f66200e578ee6052aa3ac26f064e/pydantic_core-2.50.4.tar.gz"
-    sha256 "aead3b74b68396bf0feab5d57e050b730ded7df55853c1e048a87e00aaf033c6"
+    url "https://files.pythonhosted.org/packages/fb/63/0ceb815a7762576027ce388544c573d440574f95afb1302a2496b96db548/pydantic_core-2.50.5.tar.gz"
+    sha256 "1e740886083ff95530d694e6a3f09ed914bcf92a496d16acd307c6c3484fc36d"
   end
 
   resource "pygments" do
@@ -100,8 +100,8 @@ class Opencomplai < Formula
   end
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/05/8e/961c0007c59b8dd7729d542c61a4d537767a59645b82a0b521206e1e25c2/pyyaml-6.0.3.tar.gz"
-    sha256 "d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f"
+    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
+    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
   end
 
   resource "questionary" do
@@ -120,8 +120,8 @@ class Opencomplai < Formula
   end
 
   resource "typer" do
-    url "https://files.pythonhosted.org/packages/6c/aa/0de7986aa1fa856adb961c67345189b97d13f6e250b34ba68884df865f07/typer-0.29.1.tar.gz"
-    sha256 "ab6eb3880bf67ce96147734717f9ec333c06f66e361f3ea947d0be43da39f242"
+    url "https://files.pythonhosted.org/packages/f4/8f/4583099c74623e04610d9df01ff58a9217935e88fdbd4b14167ebe99c134/typer-0.29.3.tar.gz"
+    sha256 "8189a53bb9684dc551e0b61e71904b323214884f2eb14bfe71aa859ae980d10a"
   end
 
   resource "typing-extensions" do
@@ -135,8 +135,8 @@ class Opencomplai < Formula
   end
 
   resource "wcwidth" do
-    url "https://files.pythonhosted.org/packages/ea/01/e5ac23733628a6bbb91913a765fcf55ee8070d8d991bc88fdaaf805052c7/wcwidth-0.9.4.tar.gz"
-    sha256 "fd8d57d3cdfe570e3265c8fab1885c24e34ef40889c0759c0c304a19e9835954"
+    url "https://files.pythonhosted.org/packages/8e/da/d59374b2c893ae70a41fdb064637ccef218f25df8c67e5431a96708235d9/wcwidth-0.9.5.tar.gz"
+    sha256 "713534e2ecb16e0fc39f19e0a5dda997da76d010953e9e8f803e7971f8accd80"
   end
 
   def install
