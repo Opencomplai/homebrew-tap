@@ -1,0 +1,38 @@
+name: test
+
+# Installs the formula from this tap and runs its test block on macOS and Linux,
+# so every formula change is proven on a real Mac runner.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    name: brew install on ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Set up Homebrew
+        uses: Homebrew/actions/setup-homebrew@main
+      - name: Point the tap at this checkout
+        run: |
+          tap_dir="$(brew --repository)/Library/Taps/opencomplai/homebrew-tap"
+          rm -rf "$tap_dir"
+          mkdir -p "$(dirname "$tap_dir")"
+          ln -s "$GITHUB_WORKSPACE" "$tap_dir"
+      - name: Install
+        run: brew install --build-from-source opencomplai/tap/opencomplai
+      - name: Test
+        run: brew test opencomplai/tap/opencomplai
+      - name: Version
+        run: opencomplai --version
