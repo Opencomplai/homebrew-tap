@@ -5,8 +5,8 @@ class Opencomplai < Formula
 
   desc "Command-line EU AI Act compliance checks for AI systems"
   homepage "https://opencomplai.com"
-  url "https://files.pythonhosted.org/packages/19/8b/c9b647f8801ec643789103d90c055c3cd25ec35aa9e496965676189e0791/opencomplai-0.19.0.tar.gz"
-  sha256 "a404024638e7869f88e70cc00e0ada587a1728a2f825aa9c7cd0fd9be2e3fe5b"
+  url "https://files.pythonhosted.org/packages/d3/93/4cfba67ba3ba358418c967c8174fd8461977db5719eb74df5ebcf891d538/opencomplai-0.20.0.tar.gz"
+  sha256 "a4ff72250482d6c72b8af46efa4d62c397cf929060b9d2aa950b860df638d26f"
   license "AGPL-3.0-only"
 
   depends_on "pkgconf" => :build
@@ -60,13 +60,13 @@ class Opencomplai < Formula
   end
 
   resource "opencomplai-cli" do
-    url "https://files.pythonhosted.org/packages/2b/32/077a44e51e06b52c35f42f45cc340351616bb972654f0609ee2aa6b4bd4a/opencomplai_cli-0.19.0.tar.gz"
-    sha256 "9902b8ba549fc71bdf46ecc78da6fb08a3a9c447e5d2a2339bb4777e5dbfbc34"
+    url "https://files.pythonhosted.org/packages/54/80/e8cd5bce69148a713330f99c30762605e2cb8d7e62468748474054865aab/opencomplai_cli-0.20.0.tar.gz"
+    sha256 "fdeb171fe768e44d1f9af52a239bdb001fa60834593b50d45a0de01887cb56b4"
   end
 
   resource "opencomplai-core" do
-    url "https://files.pythonhosted.org/packages/68/7e/bc1e503ab950c7562cc09eb98fdb103e6f5a147e54b1f5f99e3db76d48b2/opencomplai_core-0.19.0.tar.gz"
-    sha256 "cddd8c241d9fc01b4d747c121f2545db2ca9eb3fa916210e9c75b695a08708fe"
+    url "https://files.pythonhosted.org/packages/bd/28/14eeedd428c3959dcd3a2e0bba29827e8f42bbfdd431c6a1ee4956582b5d/opencomplai_core-0.20.0.tar.gz"
+    sha256 "b904ee95160cad40fe53c36b9242926cdcaeaf036e24270f3e99f8499d9a6b47"
   end
 
   resource "pillow" do
