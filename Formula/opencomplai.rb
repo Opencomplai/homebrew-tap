@@ -9,6 +9,9 @@ class Opencomplai < Formula
   sha256 "59dc344b036f85b81154e389cf4fd52160c4e341e753b299cc21501907229871"
   license "AGPL-3.0-only"
 
+  # pillow builds pybind11, which needs both; without them pip compiles CMake itself
+  depends_on "cmake" => :build
+  depends_on "ninja" => :build
   depends_on "pkgconf" => :build
   depends_on "rust" => :build # pydantic-core and cryptography build from source
   depends_on "jpeg-turbo"
