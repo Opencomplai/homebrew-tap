@@ -5,8 +5,8 @@ class Opencomplai < Formula
 
   desc "Command-line EU AI Act compliance checks for AI systems"
   homepage "https://opencomplai.com"
-  url "https://files.pythonhosted.org/packages/83/b4/cfc79eae271787fa6922b200fc4ecc527f9d3b3d938556f2504c9c3033c1/opencomplai-0.21.0.tar.gz"
-  sha256 "59dc344b036f85b81154e389cf4fd52160c4e341e753b299cc21501907229871"
+  url "https://files.pythonhosted.org/packages/10/c3/c6740cdb463c2f3e9543a8bcd22e1cbd732fc9874ca41c4ac432587fa28f/opencomplai-0.22.0.tar.gz"
+  sha256 "39860e48330a7fc49eeb1da8f1d75361192914e99927ad18435d5dce60a7ec1d"
   license "AGPL-3.0-only"
 
   # pillow builds pybind11, which needs both; without them pip compiles CMake itself
@@ -38,8 +38,8 @@ class Opencomplai < Formula
   end
 
   resource "cryptography" do
-    url "https://files.pythonhosted.org/packages/9d/af/182eb91b0df3fe75c4d9f26fe70684569566745f6ba7e5c9c73a862c5252/cryptography-50.0.2.tar.gz"
-    sha256 "7b46165bb56eb4704e2eaaf86f3c940d19154535d9b0ca7d6d590b04060e00d5"
+    url "https://files.pythonhosted.org/packages/e5/a7/3c9b78fd33e9c264b88fb9233dba784eb3516c892386b404f93e4cb5c68b/cryptography-51.0.1.tar.gz"
+    sha256 "1f763c5bcb70bd3edcf94ba085ea576de3e1f8ca77703b7c06838a67762d7483"
   end
 
   resource "fonttools" do
@@ -53,8 +53,8 @@ class Opencomplai < Formula
   end
 
   resource "markdown-it-py" do
-    url "https://files.pythonhosted.org/packages/16/fc/cee2c45553c9a9bf77d8b0c391560c556d7ed756b1f0bb35eb5d48db09ea/markdown_it_py-4.3.0.tar.gz"
-    sha256 "91a58fa5b72c71a40cf7177250fd767480d7a2bb3ac426ccfb76fb90305fdaaa"
+    url "https://files.pythonhosted.org/packages/d6/42/7307c420a8571c10f5a10ecc9f5cccbb433093f4ba69e03f32efb09e05e6/markdown_it_py-4.4.0.tar.gz"
+    sha256 "fd3818d620986c906b06e15cd8d2013a55fe58c948ce1fe6f2ebf926145a0503"
   end
 
   resource "mdurl" do
@@ -63,13 +63,13 @@ class Opencomplai < Formula
   end
 
   resource "opencomplai-cli" do
-    url "https://files.pythonhosted.org/packages/2d/63/93aedd0e0a0eb1dd3dd8c40190ccc0a502d050801a49d33dcecb0cce8444/opencomplai_cli-0.21.0.tar.gz"
-    sha256 "f46dc21d1b8ab3ddcffe36a067f200ffba640556f3d2f430ed63c7c03d728c5f"
+    url "https://files.pythonhosted.org/packages/58/65/da8cb7cd2c563d3070d106af1b9675045b3e10bdd5b9b5e5f3c0e28920d5/opencomplai_cli-0.22.0.tar.gz"
+    sha256 "f4cc13fa8917ea1dbb55e26612a434975c0c8880fcb9954dd99635da106d51b8"
   end
 
   resource "opencomplai-core" do
-    url "https://files.pythonhosted.org/packages/b2/f5/08294a787b5a8a9fbb8c27217d5beca6dc3bc06011b8b8012fc04c018407/opencomplai_core-0.21.0.tar.gz"
-    sha256 "82f462ee3c4c77b23d5cdca71c200fa82c63ddd91f680ab92011650758100688"
+    url "https://files.pythonhosted.org/packages/94/67/c402b486e3ad2e71f3c840d2378f5782bfce0001c87532ef8507d1ffd243/opencomplai_core-0.22.0.tar.gz"
+    sha256 "f975e78afdba5a370099b24020a9be11a278dec8aaee6129c6c0684c9bd74e2e"
   end
 
   resource "pillow" do
@@ -103,8 +103,8 @@ class Opencomplai < Formula
   end
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
-    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
+    url "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz"
+    sha256 "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
   end
 
   resource "questionary" do
@@ -123,8 +123,8 @@ class Opencomplai < Formula
   end
 
   resource "typer" do
-    url "https://files.pythonhosted.org/packages/f4/8f/4583099c74623e04610d9df01ff58a9217935e88fdbd4b14167ebe99c134/typer-0.29.3.tar.gz"
-    sha256 "8189a53bb9684dc551e0b61e71904b323214884f2eb14bfe71aa859ae980d10a"
+    url "https://files.pythonhosted.org/packages/a8/84/3551659d0d3d54c329b8ac35754c17e4e1270f59910c2c1e5a13f7366d29/typer-0.29.5.tar.gz"
+    sha256 "10a9806f2b03a5579ab2ebce39c5daba9c268b61b1a3e485db040ea0e1342e68"
   end
 
   resource "typing-extensions" do
@@ -138,8 +138,8 @@ class Opencomplai < Formula
   end
 
   resource "wcwidth" do
-    url "https://files.pythonhosted.org/packages/8e/da/d59374b2c893ae70a41fdb064637ccef218f25df8c67e5431a96708235d9/wcwidth-0.9.5.tar.gz"
-    sha256 "713534e2ecb16e0fc39f19e0a5dda997da76d010953e9e8f803e7971f8accd80"
+    url "https://files.pythonhosted.org/packages/26/a7/47de4acf6d05145685a9c8ac9de666af935a1cf491197e8add76d4c4f21d/wcwidth-0.9.6.tar.gz"
+    sha256 "17ed780897b9dcc95eb71324425b2bc0500a6f4d4f2461db6ac4fd212daa3f3c"
   end
 
   def install
